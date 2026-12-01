@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 import "./mobile-spatial.css";
+import DemoBanner from "@/components/DemoBanner";
 
 export const metadata: Metadata = {
   title: "TKU AI",
@@ -23,6 +24,7 @@ export default function RootLayout({
   return (
     <html lang="zh-TW">
       <body>
+        <DemoBanner />
         <Script id="hermes-reset-hash" strategy="beforeInteractive">
           {`(function(){try{var m=/(?:^|#|&)reset=([a-f0-9]{64})/.exec(location.hash);if(m)sessionStorage.setItem("hermes_reset_token",m[1]);}catch(e){}})();`}
         </Script>

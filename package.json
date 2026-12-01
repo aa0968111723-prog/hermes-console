@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:demo": "NEXT_PUBLIC_DEMO_MODE=1 next build",
     "lint": "eslint components app/*.tsx lib/client --max-warnings 0",
     "start": "next start",
     "test": "tsx --test --test-concurrency=1 tests/*.test.ts",
